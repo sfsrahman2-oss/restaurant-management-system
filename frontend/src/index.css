@@ -1,0 +1,15 @@
+:root { --brand: #c0392b; }
+body { background: #f7f5f2; }
+.navbar-brand { font-weight: 700; }
+.btn-brand { background: var(--brand); color: #fff; border: none; }
+.btn-brand:hover { background: #a93226; color: #fff; }
+.text-brand { color: var(--brand); }
+.food-img { height: 180px; object-fit: cover; background: #eee; }
+.food-img-placeholder { height: 180px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #f3e5d8, #e8d5c4); font-size: 3rem; color: #b08968; }
+.hero { background: linear-gradient(135deg, #2c3e50, #c0392b); color: #fff; border-radius: 1rem; }
+.stat-card { border: none; border-left: 4px solid var(--brand); }
+.admin-sidebar .nav-link { color: #333; border-radius: .5rem; }
+.admin-sidebar .nav-link.active { background: var(--brand); color: #fff; }
+.table td, .table th { vertical-align: middle; }
+@media print { .no-print { display: none !important; } body { background: #fff; } }
