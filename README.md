@@ -60,7 +60,7 @@ restaurant-management-system/
 │   ├── orders/        # Cart, CartItem, Order, OrderItem, Payment, dashboard, tests, seed_data command
 │   ├── manage.py
 │   ├── requirements.txt
-│   └── .env.example
+│   └── .env
 ├── frontend/
 │   ├── src/
 │   │   ├── api/         # axios instance with JWT + auto token refresh
@@ -68,7 +68,7 @@ restaurant-management-system/
 │   │   ├── components/  # Navbar, ProtectedRoute, AdminLayout, FoodCard, Loader, messages, StatusBadge
 │   │   └── pages/       # Home, Login, Register, Profile, customer/*, admin/*
 │   ├── package.json
-│   └── .env.example
+│   └── .env
 └── screenshots/
 ```
 
