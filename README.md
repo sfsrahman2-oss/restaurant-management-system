@@ -89,15 +89,6 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Create the `.env` file from the example and set your own secret key:
-
-```bash
-# Windows
-copy .env.example .env
-# macOS / Linux
-cp .env.example .env
-```
-
 Generate a key and paste it as `SECRET_KEY` in `.env`:
 
 ```bash
@@ -127,10 +118,6 @@ Open a second terminal:
 ```bash
 cd frontend
 npm install
-# Windows
-copy .env.example .env
-# macOS / Linux
-cp .env.example .env
 npm run dev
 ```
 
